@@ -1,0 +1,479 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>루센트 스킨 LUCENT SKIN | 대전 서구 피부관리 · 멜라닌 색소 · 기미 · 잡티 · 모공</title>
+<meta name="description" content="대전 서구 피부관리 루센트 스킨. 기미 · 잡티 · 주근깨 멜라닌색소 전문 · 모공축소/문제성 1:1 맞춤 피부 솔루션 · 루센톤 멜라닌케어 · 멀티클리어 · 워터글로우 · 100% 예약제." />
+<link rel="canonical" href="https://lucentskin-sample.lgt3232.workers.dev/" />
+<meta name="theme-color" content="#F3EBE0" />
+<meta property="og:type" content="website" />
+<meta property="og:locale" content="ko_KR" />
+<meta property="og:site_name" content="루센트 스킨 LUCENT SKIN" />
+<meta property="og:title" content="루센트 스킨 LUCENT SKIN | 대전 피부관리 · 멜라닌 색소" />
+<meta property="og:description" content="Reveal Your Natural Radiance · 기미 · 잡티 · 주근깨 멜라닌색소 전문 · 대전 서구" />
+<meta property="og:url" content="https://lucentskin-sample.lgt3232.workers.dev/" />
+<meta property="og:image" content="https://lucentskin-sample.lgt3232.workers.dev/og-ls-v01.jpg" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta name="twitter:card" content="summary_large_image" />
+<link rel="icon" href="favicon-ls-v01.png" type="image/png" />
+<!-- 시안 도메인 = lucentskin-sample.lgt3232.workers.dev. 고객 인계 시 grep lgt3232 → canonical·og:url·og:image·JSON-LD url/image 치환 -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BeautySalon",
+  "name": "루센트 스킨",
+  "alternateName": "LUCENT SKIN",
+  "url": "https://lucentskin-sample.lgt3232.workers.dev/",
+  "image": "https://lucentskin-sample.lgt3232.workers.dev/og-ls-v01.jpg",
+  "telephone": "+82-10-6646-7559",
+  "address": { "@type": "PostalAddress", "streetAddress": "구봉산북로21번길 12 2층", "addressLocality": "서구", "addressRegion": "대전", "addressCountry": "KR" },
+  "openingHoursSpecification": [
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"], "opens": "11:00", "closes": "21:00" }
+  ],
+  "sameAs": ["https://www.instagram.com/lucent_skin_", "https://m.place.naver.com/place/2017323099/home"]
+}
+</script>
+<link rel="preload" as="font" type="font/woff2" href="ls-pretendard-v01.woff2" crossorigin />
+<script>document.documentElement.className+=' js';</script>
+<style>
+@font-face{ font-family:"LS Serif"; font-style:normal; font-weight:400; font-display:swap; src:url("ls-bodoni-v01.woff2") format("woff2"); }
+@font-face{ font-family:"LS Serif"; font-style:italic; font-weight:400; font-display:swap; src:url("ls-bodoni-i-v01.woff2") format("woff2"); }
+@font-face{ font-family:"LS Sans"; font-style:normal; font-weight:400 700; font-display:swap; src:url("ls-pretendard-v01.woff2") format("woff2"); }
+
+/* 루센트 스킨 · "Sunlit Beige" (v0.1) — 사장님 로고(베이지 실크 · 창 너머 햇빛과 잎 그림자 · 토프 골드 LS) → 화장품 브랜드처럼 · 배경 전체에 일렁이는 햇빛 줄기 + 흐린 잎 그림자(천천히 흔들림) · Bodoni Moda + Pretendard · 모서리 2px */
+:root{
+  --cream:#F3EBE0;
+  --ivory:#FBF7F1;
+  --silk:#EADFCF;
+  --gold:#A49074;        /* 로고 토프 골드 · 장식(선 · 별) */
+  --taupe:#7A664E;       /* 제목 · 강조 · 크림 위 4.6:1 */
+  --taupe-d:#6E5A43;     /* 버튼 · 작은 강조 · 흰 글자 6.6:1 */
+  --ink:#4A3F35;
+  --body:#5A4E43;
+  --soft:#6B5D4E;        /* 크림 위 5.4:1 */
+  --line:rgba(122,102,78,.24);
+  --panel:rgba(251,247,241,.82);
+  --serif:"LS Serif","Didot","Bodoni 72",Georgia,serif;
+  --sans:"LS Sans",-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;
+  --wrap:1120px;
+  --gut:clamp(20px,5vw,56px);
+  --r:2px;
+  --head:68px;
+}
+*,*::before,*::after{ box-sizing:border-box; }
+html{ -webkit-text-size-adjust:100%; text-size-adjust:100%; }
+body{ margin:0; color:var(--body); font-family:var(--sans); font-size:16px; line-height:1.8; word-break:keep-all; overflow-wrap:break-word; -webkit-font-smoothing:antialiased;
+  background:
+    radial-gradient(80% 60% at 20% 0%, rgba(255,250,242,.9), rgba(255,250,242,0) 60%),
+    radial-gradient(70% 50% at 100% 60%, rgba(234,223,207,.9), rgba(234,223,207,0) 70%),
+    linear-gradient(170deg,#F6EFE5 0%,#F1E7DA 45%,#F4ECE1 100%);
+  background-attachment:scroll; }
+img{ display:block; max-width:100%; height:auto; }
+a{ color:inherit; text-decoration:none; }
+h1,h2,h3,h4,p,ul,ol,dl,dd,figure{ margin:0; }
+ul,ol{ padding:0; list-style:none; }
+:focus-visible{ outline:2px solid var(--taupe-d); outline-offset:3px; }
+.nw{ white-space:nowrap; }
+.wrap{ width:100%; max-width:var(--wrap); margin:0 auto; padding:0 var(--gut); }
+.skip{ position:absolute; left:-9999px; top:8px; background:var(--ink); color:var(--white,#fff); padding:8px 12px; z-index:300; }
+.skip:focus{ left:8px; }
+section[id]{ scroll-margin-top:calc(var(--head) + 10px); }
+
+/* 햇빛 · 잎 그림자 층 (화면 뒤에 고정 · 천천히 일렁임) */
+.sun{ position:fixed; inset:0; z-index:-1; pointer-events:none; overflow:hidden; }
+.sun svg{ position:absolute; width:140%; height:140%; left:-20%; top:-20%; }
+.sun .beams{ opacity:.9; will-change:transform; animation:sunDrift 22s ease-in-out infinite alternate; }
+.sun .leaves{ will-change:transform; animation:leafSway 13s ease-in-out infinite alternate; }
+@keyframes sunDrift{ from{ transform:translate3d(-2%,0,0) rotate(0deg); } to{ transform:translate3d(3%,2%,0) rotate(1.5deg); } }
+@keyframes leafSway{ 0%{ transform:translate3d(0,0,0) rotate(0deg) scale(1); } 50%{ transform:translate3d(1.2%,-.8%,0) rotate(1.4deg) scale(1.01); } 100%{ transform:translate3d(-1%,1%,0) rotate(-1.2deg) scale(1); } }
+
+.btn{ display:inline-flex; align-items:center; justify-content:center; gap:8px; min-height:48px; padding:.55em 1.5em; border:1px solid var(--taupe-d); border-radius:var(--r); font-size:.94rem; font-weight:600; letter-spacing:.02em; color:var(--taupe-d); background:rgba(251,247,241,.6); transition:background-color .2s, color .2s, border-color .2s; }
+.btn.main{ background:var(--taupe-d); color:#FFFFFF; }
+.btn svg{ width:18px; height:18px; flex:none; }
+@media (hover:hover){ .btn:hover{ background:var(--ink); border-color:var(--ink); color:#FFFFFF; } }
+.btns{ display:flex; flex-wrap:wrap; gap:10px; }
+
+/* 헤더 */
+.site-head{ position:sticky; top:0; z-index:50; background:var(--ivory); border-bottom:1px solid var(--line); }
+.site-head .wrap{ display:flex; align-items:center; justify-content:space-between; gap:16px; min-height:68px; }
+.logo{ display:inline-flex; align-items:center; gap:10px; color:var(--ink); }
+.logo img{ width:30px; height:auto; }
+.logo b{ font-family:var(--serif); font-weight:400; font-size:1.15rem; letter-spacing:.24em; line-height:1; white-space:nowrap; }
+.nav{ display:flex; align-items:center; gap:24px; font-size:.92rem; font-weight:500; color:var(--ink); }
+@media (hover:hover){ .nav a:not(.btn):hover{ color:var(--taupe-d); } }
+.nav .btn{ min-height:42px; padding:.35em 1.1em; font-size:.86rem; white-space:nowrap; }
+.snav{ display:flex; gap:18px; overflow-x:auto; padding:0 var(--gut) 10px; scrollbar-width:none; font-size:.86rem; font-weight:500; color:var(--soft); }
+.snav::-webkit-scrollbar{ display:none; }
+.snav a{ flex:none; }
+
+/* 공통 */
+.sec{ padding:clamp(64px,9vw,120px) 0; }
+.head{ text-align:center; margin-bottom:clamp(32px,5vw,56px); }
+.head .no{ display:flex; align-items:center; justify-content:center; gap:12px; font-family:var(--serif); font-style:normal; font-variant-numeric:lining-nums; letter-spacing:.2em; font-size:.95rem; color:var(--taupe); }
+.head .no::before, .head .no::after{ content:""; width:36px; height:1px; background:var(--gold); }
+.head .h2{ margin-top:10px; font-family:var(--serif); font-weight:400; font-size:clamp(2.1rem,5.4vw,3.6rem); line-height:1.1; letter-spacing:.06em; color:var(--ink); }
+.head .ko{ margin-top:12px; font-size:.92rem; font-weight:600; letter-spacing:.16em; color:var(--soft); }
+.head p:not([class]){ margin:18px auto 0; max-width:38em; }
+.star{ display:inline-block; width:12px; height:12px; }
+.panel{ background:var(--panel); border:1px solid rgba(255,255,255,.7); border-radius:var(--r); box-shadow:0 24px 60px -36px rgba(74,63,53,.35); }
+
+/* 히어로 */
+.hero{ position:relative; min-height:min(92vh,860px); display:grid; align-items:center; text-align:center; }
+.hero .wrap{ padding-top:clamp(48px,8vw,96px); padding-bottom:clamp(56px,8vw,104px); }
+.hero .mark{ width:clamp(76px,9vw,104px); height:auto; margin:0 auto; }
+.hero h1{ margin-top:22px; font-family:var(--serif); font-weight:400; font-size:clamp(1.9rem,8.6vw,5.8rem); line-height:1; letter-spacing:.18em; padding-left:.18em; color:var(--ink); white-space:nowrap; }
+.hero .rule{ display:flex; align-items:center; justify-content:center; gap:14px; margin:20px auto 0; color:var(--gold); }
+.hero .rule::before, .hero .rule::after{ content:""; width:min(18vw,120px); height:1px; background:var(--gold); }
+.hero .tag{ margin-top:16px; font-family:var(--serif); font-style:italic; font-size:clamp(1.1rem,2.6vw,1.5rem); letter-spacing:.04em; color:var(--taupe); }
+.hero .kname{ margin-top:22px; font-size:1rem; font-weight:700; letter-spacing:.34em; color:var(--ink); }
+.hero .quote{ margin-top:10px; font-size:clamp(1.02rem,2.2vw,1.15rem); color:var(--body); }
+.hero .meta{ margin-top:6px; font-size:.9rem; color:var(--soft); }
+.hero .btns{ justify-content:center; margin-top:28px; }
+
+/* 철학 */
+.pillars{ display:grid; gap:12px; margin-top:28px; }
+.pillars li{ padding:22px 24px; text-align:center; font-weight:700; color:var(--ink); }
+.pillars li small{ display:block; margin-bottom:4px; font-family:var(--serif); font-style:italic; font-weight:400; font-size:1.05rem; color:var(--taupe); }
+.philo{ max-width:46em; margin:0 auto; padding:clamp(28px,4vw,48px); text-align:center; }
+.philo p + p{ margin-top:14px; }
+
+/* 시그니처 케어 */
+.cares{ display:grid; gap:16px; }
+.care{ display:grid; gap:14px; padding:clamp(24px,3.5vw,36px); }
+.care .num{ font-family:var(--serif); font-style:normal; font-variant-numeric:lining-nums; font-size:2.4rem; line-height:1; color:var(--gold); }
+.care .en{ font-family:var(--serif); font-weight:400; font-size:.95rem; letter-spacing:.22em; color:var(--taupe); }
+.care h3{ font-size:1.3rem; font-weight:700; color:var(--ink); }
+.care .tags{ font-size:.95rem; color:var(--body); }
+.care .time{ display:inline-flex; align-items:center; gap:6px; justify-self:start; padding:.2em .9em; border:1px solid var(--line); border-radius:var(--r); font-size:.85rem; font-weight:600; color:var(--soft); }
+.plist{ border-top:1px solid var(--line); }
+.plist li{ display:flex; align-items:baseline; gap:12px; padding:10px 0; border-bottom:1px solid var(--line); }
+.plist li > span{ min-width:0; font-weight:500; color:var(--ink); }
+.plist li > span small{ display:block; font-size:.8rem; font-weight:400; color:var(--soft); }
+.plist li > b{ margin-left:auto; flex:none; white-space:nowrap; font-weight:700; font-variant-numeric:tabular-nums; color:var(--ink); }
+.mnote{ margin-top:22px; text-align:center; font-size:.9rem; color:var(--soft); }
+
+/* 추천 */
+.recos{ max-width:760px; margin:0 auto; display:grid; gap:10px; counter-reset:rc; }
+.recos li{ display:flex; align-items:center; gap:18px; padding:16px 22px; counter-increment:rc; color:var(--ink); font-weight:600; }
+.recos li::before{ content:counter(rc); flex:none; width:30px; font-family:var(--serif); font-style:normal; font-weight:400; font-variant-numeric:lining-nums; font-size:1.7rem; line-height:1; color:var(--taupe); text-align:center; }
+
+/* 공간 */
+.room{ display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:12px; max-width:900px; margin:0 auto; }
+.room img{ width:100%; aspect-ratio:4/5; object-fit:cover; border-radius:var(--r); }
+.room-note{ margin-top:20px; text-align:center; font-weight:600; color:var(--ink); }
+
+/* 오시는 길 */
+.visit .grid{ display:grid; gap:24px; align-items:center; }
+.visit .box{ padding:clamp(24px,3.5vw,40px); }
+.info{ border-top:1px solid var(--line); }
+.info .row{ display:grid; grid-template-columns:76px minmax(0,1fr); gap:12px; padding:13px 0; border-bottom:1px solid var(--line); font-size:.95rem; }
+.info .row dt{ font-weight:700; color:var(--taupe-d); }
+.info .row dd{ color:var(--ink); }
+.info .row dd a{ text-decoration:underline; text-underline-offset:3px; }
+.info .row dd small{ display:block; font-size:.88rem; color:var(--soft); }
+.visit .btns{ margin-top:22px; }
+.mapframe{ display:block; width:100%; height:420px; border:1px solid rgba(255,255,255,.7); border-radius:var(--r); filter:sepia(.18) saturate(.75); }
+
+/* 푸터 · 하단 바 */
+.site-foot{ background:var(--ivory); color:var(--soft); padding:52px 0 calc(96px + env(safe-area-inset-bottom)); font-size:.9rem; text-align:center; border-top:1px solid var(--line); }
+.site-foot .mark{ width:44px; height:auto; margin:0 auto; }
+.site-foot .fl{ margin-top:10px; font-family:var(--serif); font-weight:400; font-size:1.3rem; letter-spacing:.24em; color:var(--ink); }
+.site-foot p{ margin-top:10px; }
+.site-foot .links{ margin-top:16px; display:flex; flex-wrap:wrap; justify-content:center; gap:8px 18px; }
+.site-foot .links a{ text-decoration:underline; text-underline-offset:3px; color:var(--ink); }
+.site-foot .copy{ margin-top:18px; font-size:.8rem; }
+.quick{ position:fixed; left:0; right:0; bottom:0; z-index:60; display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); background:var(--ivory); border-top:1px solid var(--line); padding-bottom:env(safe-area-inset-bottom); }
+.quick a{ text-align:center; padding:16px 6px; font-size:.92rem; font-weight:600; color:var(--ink); border-left:1px solid var(--line); }
+.quick a:first-child{ border-left:0; background:var(--taupe-d); color:#FFFFFF; }
+.quick :focus-visible{ outline-offset:-4px; }
+.quick a:first-child:focus-visible{ outline-color:#FFFFFF; }
+
+/* 나타나기 */
+.js .reveal{ opacity:0; transform:translateY(16px); transition:opacity .8s ease, transform .8s ease; }
+.js .reveal.is-in{ opacity:1; transform:none; }
+@media (prefers-reduced-motion:reduce){ .js .reveal{ transform:none; transition:opacity .4s; } }
+
+@media (min-width:700px){
+  .pillars{ grid-template-columns:repeat(2,minmax(0,1fr)); }
+}
+@media (min-width:900px){
+  .snav{ display:none; }
+  .quick{ display:none; }
+  .site-foot{ padding-bottom:52px; }
+  .cares{ grid-template-columns:repeat(3,minmax(0,1fr)); align-items:stretch; }
+  .visit .grid{ grid-template-columns:minmax(0,5fr) minmax(0,6fr); gap:40px; }
+  .mapframe{ height:480px; }
+}
+@media (max-width:899.98px){
+  :root{ --head:104px; }
+  .site-head .wrap{ min-height:64px; }
+  .nav a:not(.btn){ display:none; }
+  .hero{ min-height:0; }
+}
+@media (max-width:899.98px) and (max-height:700px){
+  .hero .wrap{ padding-top:28px; }
+  .hero h1{ margin-top:14px; }
+  .hero .rule{ margin-top:12px; }
+  .hero .tag{ margin-top:10px; }
+  .hero .kname{ margin-top:14px; }
+  .hero .btns{ margin-top:18px; }
+}
+@media (max-width:899.98px) and (max-height:600px){ .hero .mark{ width:60px; } .hero .quote, .hero .rule{ display:none; } .hero h1{ font-size:2.4rem; } }
+@media (max-width:899.98px) and (max-height:500px){ .hero .mark, .hero .meta{ display:none; } .hero h1{ margin-top:0; font-size:2.2rem; } .hero .kname{ margin-top:8px; } .hero .btns{ margin-top:12px; } }
+@media (max-width:429.98px){ .hero h1{ letter-spacing:.12em; padding-left:.12em; } .logo b{ font-size:.98rem; letter-spacing:.16em; } .logo img{ width:26px; } .nav .btn{ padding:.35em .8em; font-size:.84rem; } }
+@media (max-width:399.98px){
+  .info .row{ grid-template-columns:minmax(0,1fr); gap:2px; }
+  .snav{ gap:14px; }
+  .recos li{ gap:12px; padding:14px 16px; }
+}
+@media (max-width:359.98px){ .hero h1{ font-size:1.7rem; letter-spacing:.1em; padding-left:.1em; } .hero .meta{ font-size:.82rem; } .nav .btn{ padding:.35em .6em; font-size:.8rem; } .quick a{ padding:16px 2px; font-size:.84rem; } .logo b{ font-size:.9rem; letter-spacing:.12em; } .hero .btns{ gap:8px; } .hero .btn{ padding:.55em .9em; font-size:.88rem; } }
+@media (max-height:500px){ .snav{ display:none; } }
+@media print{
+  .sun{ display:none; }
+  .js .reveal{ opacity:1; transform:none; transition:none; }
+  .quick, .site-head{ display:none; }
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">본문 바로가기</a>
+
+<div class="sun" aria-hidden="true">
+  <svg class="beams" viewBox="0 0 1200 900" preserveAspectRatio="xMidYMid slice">
+    <defs>
+      <filter id="beamBlur" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="22"/></filter>
+      <linearGradient id="beamG" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FFFFFF" stop-opacity="0"/><stop offset=".5" stop-color="#FFFCF5" stop-opacity=".85"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/></linearGradient>
+    </defs>
+    <g filter="url(#beamBlur)" transform="rotate(-28 600 450)">
+      <rect x="80" y="-300" width="120" height="1600" fill="url(#beamG)"/>
+      <rect x="300" y="-300" width="70" height="1600" fill="url(#beamG)" opacity=".7"/>
+      <rect x="470" y="-300" width="170" height="1600" fill="url(#beamG)"/>
+      <rect x="760" y="-300" width="60" height="1600" fill="url(#beamG)" opacity=".6"/>
+      <rect x="900" y="-300" width="140" height="1600" fill="url(#beamG)" opacity=".8"/>
+    </g>
+    <g filter="url(#beamBlur)" transform="rotate(-28 600 450)" fill="#8C7659" fill-opacity=".07">
+      <rect x="215" y="-300" width="70" height="1600"/>
+      <rect x="660" y="-300" width="90" height="1600"/>
+      <rect x="1060" y="-300" width="80" height="1600"/>
+    </g>
+  </svg>
+  <svg class="leaves" viewBox="0 0 1200 900" preserveAspectRatio="xMidYMid slice">
+    <defs><filter id="leafBlur" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="10"/></filter></defs>
+    <g filter="url(#leafBlur)" fill="#7A664E" fill-opacity=".10">
+      <path d="M-40 120 C 140 170, 260 230, 420 360" stroke="#7A664E" stroke-opacity=".10" stroke-width="7" fill="none"/>
+      <ellipse cx="70" cy="120" rx="58" ry="20" transform="rotate(-20 70 120)"/>
+      <ellipse cx="120" cy="190" rx="62" ry="22" transform="rotate(35 120 190)"/>
+      <ellipse cx="190" cy="150" rx="54" ry="19" transform="rotate(-35 190 150)"/>
+      <ellipse cx="250" cy="240" rx="66" ry="23" transform="rotate(40 250 240)"/>
+      <ellipse cx="300" cy="200" rx="52" ry="18" transform="rotate(-25 300 200)"/>
+      <ellipse cx="360" cy="300" rx="60" ry="21" transform="rotate(50 360 300)"/>
+      <ellipse cx="410" cy="270" rx="48" ry="17" transform="rotate(-15 410 270)"/>
+      <path d="M1260 640 C 1100 610, 980 660, 860 780" stroke="#7A664E" stroke-opacity=".09" stroke-width="6" fill="none"/>
+      <ellipse cx="1150" cy="610" rx="60" ry="21" transform="rotate(15 1150 610)"/>
+      <ellipse cx="1080" cy="680" rx="56" ry="20" transform="rotate(-40 1080 680)"/>
+      <ellipse cx="1020" cy="630" rx="50" ry="18" transform="rotate(30 1020 630)"/>
+      <ellipse cx="950" cy="720" rx="62" ry="22" transform="rotate(-50 950 720)"/>
+      <ellipse cx="900" cy="680" rx="46" ry="16" transform="rotate(20 900 680)"/>
+    </g>
+  </svg>
+</div>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-cal" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3.8" y="5.2" width="16.4" height="15" rx="1"/><path d="M3.8 9.8h16.4M8 3.2v4M16 3.2v4"/></g></symbol>
+  <symbol id="i-chat" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" d="M12 4.5c4.7 0 8.5 3 8.5 6.7s-3.8 6.7-8.5 6.7c-.8 0-1.6-.1-2.4-.3L5.5 19.5l1.1-3.3C4.7 15 3.5 13.2 3.5 11.2 3.5 7.5 7.3 4.5 12 4.5Z"/></symbol>
+  <symbol id="i-call" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" d="M6.6 3.5 9 3.9l1.2 3.9-1.9 1.6a12 12 0 0 0 6.3 6.3l1.6-1.9 3.9 1.2.4 2.4c.1.9-.6 1.7-1.5 1.7A16.7 16.7 0 0 1 4.9 5c0-.9.8-1.6 1.7-1.5Z"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></g></symbol>
+  <symbol id="i-star" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2c.6 5.2 4.8 9.4 10 10-5.2.6-9.4 4.8-10 10-.6-5.2-4.8-9.4-10-10 5.2-.6 9.4-4.8 10-10Z"/></symbol>
+</svg>
+
+<header class="site-head" id="top">
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="루센트 스킨 처음으로"><img src="ls-mark-ink-v01.png" alt="" width="303" height="307" /><b>LUCENT SKIN</b></a>
+    <nav class="nav" aria-label="주요 메뉴"><a href="#philosophy">소개</a><a href="#care">관리 · 가격</a><a href="#room">공간</a><a href="#visit">오시는 길</a><a class="btn main" href="https://naver.me/FTdHJYQA" target="_blank" rel="noopener">네이버 예약</a></nav>
+  </div>
+  <nav class="snav" aria-label="섹션 바로가기"><a href="#philosophy">소개</a><a href="#care">관리 · 가격</a><a href="#foryou">추천</a><a href="#room">공간</a><a href="#visit">오시는 길</a></nav>
+</header>
+
+<main id="main">
+  <section class="hero" aria-labelledby="hero-h">
+    <div class="wrap">
+      <img class="mark" src="ls-mark-ink-v01.png" alt="" width="303" height="307" />
+      <h1 id="hero-h">LUCENT SKIN</h1>
+      <p class="rule" aria-hidden="true"><svg class="star"><use href="#i-star"/></svg></p>
+      <p class="tag" lang="en">Reveal Your Natural Radiance</p>
+      <p class="kname">루센트 스킨</p>
+      <p class="quote">건강한 피부가 만드는, <span class="nw">더 빛나는 당신</span></p>
+      <p class="meta"><span class="nw">기미 · 잡티 · 주근깨 멜라닌색소 전문 ·</span> <span class="nw">1:1 밀착관리</span></p>
+      <div class="btns">
+        <a class="btn main" href="https://naver.me/FTdHJYQA" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-cal"/></svg>네이버 예약</a>
+        <a class="btn" href="https://pf.kakao.com/_XEhfX" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-chat"/></svg>카톡 상담</a>
+        <a class="btn" href="tel:01066467559"><svg aria-hidden="true"><use href="#i-call"/></svg>010-6646-7559</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="philosophy" aria-labelledby="ph-h">
+    <div class="wrap">
+      <div class="head reveal">
+        <p class="no" lang="en">01</p>
+        <h2 class="h2" id="ph-h" lang="en">Philosophy</h2>
+        <p class="ko">루센트 스킨</p>
+      </div>
+      <div class="philo panel reveal">
+        <p>기미, 잡티, 주근깨, 흑자 등 반복되는 색소 고민은 피부 상태와 원인을 정확하게 파악한 맞춤 케어가 중요합니다.</p>
+        <p>다양한 피부 타입과 원인으로 도드라지는 모공 고민을 위한 모공 클리어 케어부터 늘어진 피부결, 거친 결 개선을 위한 집중 관리까지 피부 고민별 맞춤 솔루션을 진행하고 있답니다</p>
+      </div>
+      <ul class="pillars">
+        <li class="panel reveal"><small lang="en">Melanin</small>기미 · 잡티 · 주근깨 멜라닌색소 전문</li>
+        <li class="panel reveal"><small lang="en">Pore &amp; Trouble</small>모공축소/문제성 1:1 맞춤 피부 솔루션</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="sec" id="care" aria-labelledby="care-h">
+    <div class="wrap">
+      <div class="head reveal">
+        <p class="no" lang="en">02</p>
+        <h2 class="h2" id="care-h" lang="en">Signature Care</h2>
+        <p class="ko">시그니처 케어</p>
+      </div>
+      <div class="cares">
+        <article class="care panel reveal">
+          <p class="num" lang="en">01</p>
+          <p class="en" lang="en">SIGNATURE CARE</p>
+          <h3>루센톤 멜라닌케어</h3>
+          <p class="tags">기미 · 잡티 · 주근깨 · 흑자 · 검버섯 등 <span class="nw">다양한 멜라닌 색소케어</span></p>
+          <p class="time"><svg class="star" aria-hidden="true"><use href="#i-clock"/></svg>6~70분 소요</p>
+          <ul class="plist"><li><span>루센톤 멜라닌케어</span><b>30,000원 부터~</b></li><li><span>풀페이스<small>개수 무제한 · 1회</small></span><b>250,000원</b></li></ul>
+        </article>
+        <article class="care panel reveal">
+          <p class="num" lang="en">02</p>
+          <p class="en" lang="en">MULTI CLEAR</p>
+          <h3>멀티클리어</h3>
+          <p class="tags">문제성피부 · 여드름 흔적 · 모공축소 · 장벽복구 · <span class="nw">바르는 스킨보톡스 케어</span></p>
+          <p class="time"><svg class="star" aria-hidden="true"><use href="#i-clock"/></svg>60분 소요</p>
+          <ul class="plist"><li><span>1회</span><b>150,000원</b></li><li><span>3회</span><b>400,000원</b></li><li><span>5회</span><b>600,000원</b></li></ul>
+        </article>
+        <article class="care panel reveal">
+          <p class="num" lang="en">03</p>
+          <p class="en" lang="en">WATER GLOW</p>
+          <h3>워터글로우</h3>
+          <p class="tags">수분광채 · 모찌피부 · 속건조개선 · 환절기 시즌 · 신부관리</p>
+          <p class="time"><svg class="star" aria-hidden="true"><use href="#i-clock"/></svg>60분 소요</p>
+          <ul class="plist"><li><span>1회</span><b>110,000원</b></li><li><span>3회</span><b>300,000원</b></li><li><span>5회</span><b>450,000원</b></li></ul>
+        </article>
+      </div>
+      <p class="mnote">가격은 루센트 스킨 시그니처 케어 안내 기준이에요.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="foryou" aria-labelledby="fy-h">
+    <div class="wrap">
+      <div class="head reveal">
+        <p class="no" lang="en">03</p>
+        <h2 class="h2" id="fy-h" lang="en">For You</h2>
+        <p class="ko">루센톤 멜라닌 케어 이런 분들께 추천드려요</p>
+      </div>
+      <ol class="recos">
+        <li class="panel reveal">색소 때문에 화장으로 커버하기 바빴던 분</li>
+        <li class="panel reveal">홈 케어 제품으로 효과를 하나도 못 봤던 분</li>
+        <li class="panel reveal">색소 관리 비용 견적이 부담이셨던 분</li>
+        <li class="panel reveal">피부가 예민해서 아무 관리나 받지 못했던 분</li>
+        <li class="panel reveal">일시적인 효과가 아닌, 꾸준한 맑은 피부가 되고 싶은 분</li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="sec" id="room" aria-labelledby="rm-h">
+    <div class="wrap">
+      <div class="head reveal">
+        <p class="no" lang="en">04</p>
+        <h2 class="h2" id="rm-h" lang="en">The Room</h2>
+        <p class="ko">1:1 밀착관리 · 100% 예약제 운영</p>
+      </div>
+      <div class="room reveal">
+        <img src="ls-room1.webp" alt="블라인드 창가에 화분이 놓인 매장 안" width="880" height="1100" loading="lazy" decoding="async" />
+        <img src="ls-room2.webp" alt="관리 침대와 조명이 놓인 관리실" width="880" height="1100" loading="lazy" decoding="async" />
+      </div>
+    </div>
+  </section>
+
+  <section class="sec visit" id="visit" aria-labelledby="vi-h">
+    <div class="wrap">
+      <div class="head reveal">
+        <p class="no" lang="en">05</p>
+        <h2 class="h2" id="vi-h" lang="en">Visit</h2>
+        <p class="ko">오시는 길</p>
+      </div>
+      <div class="grid">
+        <div class="box panel reveal">
+          <dl class="info">
+            <div class="row"><dt>주소</dt><dd>대전 서구 구봉산북로21번길 12 <span class="nw">2층</span></dd></div>
+            <div class="row"><dt>찾기</dt><dd>서대전IC에서 차량 <span class="nw">3~5분 거리,</span> 서일고등학교 인근에 있어 자가용 이용 시 편리하게 방문하실 수 있습니다.<small>대중교통 이용 시에는 서일고등학교 인근 버스정류장에서 도보 <span class="nw">2~3분이면 도착 가능합니다.</span></small></dd></div>
+            <div class="row"><dt>주차</dt><dd>[건물 앞 공영주차장 <span class="nw">무료이용 가능]</span></dd></div>
+            <div class="row"><dt>시간</dt><dd>월 - 토 <span class="nw">11:00 - 21:00</span><small>정기휴무 (매주 일요일) · 100% 예약제 운영</small></dd></div>
+            <div class="row"><dt>문의</dt><dd><a class="nw" href="tel:01066467559">010-6646-7559</a> · <span class="nw"><a href="tel:050713567559">0507-1356-7559</a> ·</span> <a href="https://pf.kakao.com/_XEhfX" target="_blank" rel="noopener">카카오톡</a><small>[관리중에는 통화가 어려워 문의 남겨주시면 빠르게 회신 드립니다]</small></dd></div>
+          </dl>
+          <div class="btns"><a class="btn main" href="https://naver.me/FTdHJYQA" target="_blank" rel="noopener">네이버 예약</a><a class="btn" href="https://pf.kakao.com/_XEhfX" target="_blank" rel="noopener">카톡 상담</a><a class="btn" href="https://map.naver.com/p/entry/place/2017323099" target="_blank" rel="noopener">네이버 지도</a></div>
+        </div>
+        <iframe class="mapframe reveal" src="https://www.google.com/maps?q=%EB%8C%80%EC%A0%84%20%EC%84%9C%EA%B5%AC%20%EA%B5%AC%EB%B4%89%EC%82%B0%EB%B6%81%EB%A1%9C21%EB%B2%88%EA%B8%B8%2012&amp;z=17&amp;output=embed" title="루센트 스킨 위치 지도 · 대전 서구 구봉산북로21번길 12" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <img class="mark" src="ls-mark-ink-v01.png" alt="" width="303" height="307" loading="lazy" />
+    <p class="fl">LUCENT SKIN</p>
+    <p>루센트 스킨 · 대전 서구 구봉산북로21번길 12 <span class="nw">2층 ·</span> <a class="nw" href="tel:01066467559">010-6646-7559</a></p>
+    <p class="links"><a href="https://naver.me/FTdHJYQA" target="_blank" rel="noopener">네이버 예약</a><a href="https://m.place.naver.com/place/2017323099/home" target="_blank" rel="noopener">네이버 플레이스</a><a href="https://pf.kakao.com/_XEhfX" target="_blank" rel="noopener">카카오톡 상담</a><a href="https://www.instagram.com/lucent_skin_" target="_blank" rel="noopener">인스타그램 <span class="nw">@lucent_skin_</span></a></p>
+    <p class="copy">© 루센트 스킨 LUCENT SKIN</p>
+  </div>
+</footer>
+
+<nav class="quick" aria-label="빠른 연락">
+  <a href="https://naver.me/FTdHJYQA" target="_blank" rel="noopener">네이버 예약</a>
+  <a href="https://pf.kakao.com/_XEhfX" target="_blank" rel="noopener">카톡 상담</a>
+  <a href="tel:01066467559">전화</a>
+</nav>
+
+<script>
+(function(){
+  var items=[].slice.call(document.querySelectorAll('.reveal'));
+  var show=function(el){ el.classList.add('is-in'); };
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting){ show(e.target); io.unobserve(e.target); } }); }, {threshold:.02});
+    items.forEach(function(el){ io.observe(el); });
+  } else { items.forEach(show); }
+  setTimeout(function(){
+    if(!('IntersectionObserver' in window) || document.visibilityState==='hidden'){ items.forEach(show); return; }
+    items.forEach(function(el){ if(el.getBoundingClientRect().top < window.innerHeight){ show(el); } });
+  }, 1600);
+  var tk=false;
+  window.addEventListener('scroll',function(){ if(tk) return; tk=true; requestAnimationFrame(function(){ tk=false; items.forEach(function(el){ if(!el.classList.contains('is-in') && el.getBoundingClientRect().top < window.innerHeight){ show(el); } }); }); },{passive:true});
+
+  /* 앵커 이동(R-25) */
+  document.addEventListener('click',function(e){
+    var a=e.target.closest ? e.target.closest('a[href^="#"]') : null; if(!a) return;
+    var id=a.getAttribute('href'); if(id.length<2) return;
+    var el=document.querySelector(id); if(!el) return;
+    e.preventDefault();
+    var head=document.querySelector('.site-head'); var off=(head ? head.getBoundingClientRect().height : 0)+10;
+    var y0=window.pageYOffset, y1=(id==='#top') ? 0 : Math.max(0, el.getBoundingClientRect().top+y0-off);
+    var dur=650, s0=null, done=false;
+    function ease(p){ return p<.5 ? 4*p*p*p : 1-Math.pow(-2*p+2,3)/2; }
+    function stop(){ done=true; window.removeEventListener('wheel',stop); window.removeEventListener('touchstart',stop); }
+    function finish(){ stop(); if(id!=='#top'){ if(!el.hasAttribute('tabindex')){ el.setAttribute('tabindex','-1'); } el.focus({preventScroll:true}); } }
+    window.addEventListener('wheel',stop,{passive:true}); window.addEventListener('touchstart',stop,{passive:true});
+    function step(ts){ if(done) return; if(s0===null) s0=ts; var p=Math.min((ts-s0)/dur,1); window.scrollTo(0, y0+(y1-y0)*ease(p)); if(p<1){ requestAnimationFrame(step); } else { finish(); } }
+    requestAnimationFrame(step);
+    setTimeout(function(){ if(!done){ window.scrollTo(0,y1); finish(); } }, dur+300);
+    if(history.pushState){ history.pushState(null,'',id); }
+  });
+})();
+</script>
+</body>
+</html>
