@@ -141,13 +141,13 @@ section[id]{ scroll-margin-top:calc(var(--head) + 10px); }
 
 /* 시그니처 케어 */
 .cares{ display:grid; gap:16px; }
-.care{ display:grid; gap:14px; padding:clamp(24px,3.5vw,36px); }
-.care .num{ font-family:var(--serif); font-style:normal; font-variant-numeric:lining-nums; font-size:2.4rem; line-height:1; color:var(--gold); }
+.care{ display:flex; flex-direction:column; gap:14px; padding:clamp(24px,3.5vw,36px); }
+.care .num{ font-family:var(--serif); font-style:normal; font-variant-numeric:lining-nums; font-size:2.4rem; line-height:1; color:var(--taupe); }
 .care .en{ font-family:var(--serif); font-weight:400; font-size:.95rem; letter-spacing:.22em; color:var(--taupe); }
 .care h3{ font-size:1.3rem; font-weight:700; color:var(--ink); }
 .care .tags{ font-size:.95rem; color:var(--body); }
-.care .time{ display:inline-flex; align-items:center; gap:6px; justify-self:start; padding:.2em .9em; border:1px solid var(--line); border-radius:var(--r); font-size:.85rem; font-weight:600; color:var(--soft); }
-.plist{ border-top:1px solid var(--line); }
+.care .time{ display:inline-flex; align-items:center; gap:6px; align-self:flex-start; padding:.2em .9em; border:1px solid var(--line); border-radius:var(--r); font-size:.85rem; font-weight:600; color:var(--soft); }
+.plist{ margin-top:auto; border-top:1px solid var(--line); }
 .plist li{ display:flex; align-items:baseline; gap:12px; padding:10px 0; border-bottom:1px solid var(--line); }
 .plist li > span{ min-width:0; font-weight:500; color:var(--ink); }
 .plist li > span small{ display:block; font-size:.8rem; font-weight:400; color:var(--soft); }
@@ -344,15 +344,15 @@ section[id]{ scroll-margin-top:calc(var(--head) + 10px); }
           <p class="num" lang="en">01</p>
           <p class="en" lang="en">SIGNATURE CARE</p>
           <h3>루센톤 멜라닌케어</h3>
-          <p class="tags">기미 · 잡티 · 주근깨 · 흑자 · 검버섯 등 <span class="nw">다양한 멜라닌 색소케어</span></p>
+          <p class="tags">기미&nbsp;· 잡티&nbsp;· 주근깨&nbsp;· 흑자&nbsp;· 검버섯 등 <span class="nw">다양한 멜라닌 색소케어</span></p>
           <p class="time"><svg class="star" aria-hidden="true"><use href="#i-clock"/></svg>6~70분 소요</p>
-          <ul class="plist"><li><span>루센톤 멜라닌케어</span><b>30,000원 부터~</b></li><li><span>풀페이스<small>개수 무제한 · 1회</small></span><b>250,000원</b></li></ul>
+          <ul class="plist"><li><span lang="en">Special Price</span><b>30,000원 부터~</b></li><li><span>풀페이스<small>개수 무제한 · 1회</small></span><b>250,000원</b></li></ul>
         </article>
         <article class="care panel reveal">
           <p class="num" lang="en">02</p>
           <p class="en" lang="en">MULTI CLEAR</p>
           <h3>멀티클리어</h3>
-          <p class="tags">문제성피부 · 여드름 흔적 · 모공축소 · 장벽복구 · <span class="nw">바르는 스킨보톡스 케어</span></p>
+          <p class="tags">문제성피부&nbsp;· 여드름 흔적&nbsp;· 모공축소&nbsp;· 장벽복구&nbsp;· <span class="nw">바르는 스킨보톡스 케어</span></p>
           <p class="time"><svg class="star" aria-hidden="true"><use href="#i-clock"/></svg>60분 소요</p>
           <ul class="plist"><li><span>1회</span><b>150,000원</b></li><li><span>3회</span><b>400,000원</b></li><li><span>5회</span><b>600,000원</b></li></ul>
         </article>
@@ -360,7 +360,7 @@ section[id]{ scroll-margin-top:calc(var(--head) + 10px); }
           <p class="num" lang="en">03</p>
           <p class="en" lang="en">WATER GLOW</p>
           <h3>워터글로우</h3>
-          <p class="tags">수분광채 · 모찌피부 · 속건조개선 · 환절기 시즌 · 신부관리</p>
+          <p class="tags">수분광채&nbsp;· 모찌피부&nbsp;· 속건조개선&nbsp;· 환절기 시즌&nbsp;· 신부관리</p>
           <p class="time"><svg class="star" aria-hidden="true"><use href="#i-clock"/></svg>60분 소요</p>
           <ul class="plist"><li><span>1회</span><b>110,000원</b></li><li><span>3회</span><b>300,000원</b></li><li><span>5회</span><b>450,000원</b></li></ul>
         </article>
@@ -377,11 +377,11 @@ section[id]{ scroll-margin-top:calc(var(--head) + 10px); }
         <p class="ko">루센톤 멜라닌 케어 이런 분들께 추천드려요</p>
       </div>
       <ol class="recos">
-        <li class="panel reveal">색소 때문에 화장으로 커버하기 바빴던 분</li>
-        <li class="panel reveal">홈 케어 제품으로 효과를 하나도 못 봤던 분</li>
-        <li class="panel reveal">색소 관리 비용 견적이 부담이셨던 분</li>
-        <li class="panel reveal">피부가 예민해서 아무 관리나 받지 못했던 분</li>
-        <li class="panel reveal">일시적인 효과가 아닌, 꾸준한 맑은 피부가 되고 싶은 분</li>
+        <li class="panel reveal"><span>색소 때문에 화장으로 커버하기 <span class="nw">바빴던 분</span></span></li>
+        <li class="panel reveal"><span>홈 케어 제품으로 효과를 하나도 못 <span class="nw">봤던 분</span></span></li>
+        <li class="panel reveal"><span>색소 관리 비용 견적이 <span class="nw">부담이셨던 분</span></span></li>
+        <li class="panel reveal"><span>피부가 예민해서 아무 관리나 받지 <span class="nw">못했던 분</span></span></li>
+        <li class="panel reveal"><span>일시적인 효과가 아닌, 꾸준한 맑은 피부가 되고 <span class="nw">싶은 분</span></span></li>
       </ol>
     </div>
   </section>
@@ -391,7 +391,7 @@ section[id]{ scroll-margin-top:calc(var(--head) + 10px); }
       <div class="head reveal">
         <p class="no" lang="en">04</p>
         <h2 class="h2" id="rm-h" lang="en">The Room</h2>
-        <p class="ko">1:1 밀착관리 · 100% 예약제 운영</p>
+        <p class="ko">1:1 밀착관리 · 100% <span class="nw">예약제 운영</span></p>
       </div>
       <div class="room reveal">
         <img src="ls-room1.webp" alt="블라인드 창가에 화분이 놓인 매장 안" width="880" height="1100" loading="lazy" decoding="async" />
@@ -413,7 +413,7 @@ section[id]{ scroll-margin-top:calc(var(--head) + 10px); }
             <div class="row"><dt>주소</dt><dd>대전 서구 구봉산북로21번길 12 <span class="nw">2층</span></dd></div>
             <div class="row"><dt>찾기</dt><dd>서대전IC에서 차량 <span class="nw">3~5분 거리,</span> 서일고등학교 인근에 있어 자가용 이용 시 편리하게 방문하실 수 있습니다.<small>대중교통 이용 시에는 서일고등학교 인근 버스정류장에서 도보 <span class="nw">2~3분이면 도착 가능합니다.</span></small></dd></div>
             <div class="row"><dt>주차</dt><dd>[건물 앞 공영주차장 <span class="nw">무료이용 가능]</span></dd></div>
-            <div class="row"><dt>시간</dt><dd>월 - 토 <span class="nw">11:00 - 21:00</span><small>정기휴무 (매주 일요일) · 100% 예약제 운영</small></dd></div>
+            <div class="row"><dt>시간</dt><dd>월~토 <span class="nw">11:00 - 21:00</span><small>일 정기휴무 (매주 일요일) · 100% <span class="nw">예약제 운영</span></small></dd></div>
             <div class="row"><dt>문의</dt><dd><a class="nw" href="tel:01066467559">010-6646-7559</a> · <span class="nw"><a href="tel:050713567559">0507-1356-7559</a> ·</span> <a href="https://pf.kakao.com/_XEhfX" target="_blank" rel="noopener">카카오톡</a><small>[관리중에는 통화가 어려워 문의 남겨주시면 빠르게 회신 드립니다]</small></dd></div>
           </dl>
           <div class="btns"><a class="btn main" href="https://naver.me/FTdHJYQA" target="_blank" rel="noopener">네이버 예약</a><a class="btn" href="https://pf.kakao.com/_XEhfX" target="_blank" rel="noopener">카톡 상담</a><a class="btn" href="https://map.naver.com/p/entry/place/2017323099" target="_blank" rel="noopener">네이버 지도</a></div>
